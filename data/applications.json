@@ -3782,5 +3782,69 @@
     "proposal": "Proposed front extension to form entrance / sitting room and wc Half Acre Church Close Meir Heath",
     "type": "Householder Ellie Cooke Map Reference: E:392810 N:340454 11/12/26",
     "flags": []
+  },
+  {
+    "ref": "26/43080/HOU",
+    "week": "18-december-2026",
+    "source_pdf": "https://www.staffordbc.gov.uk/planning-weekly-list-18-december-2026",
+    "proposal": "Removal of existing glazed conservatory roof and provision of proprietary tiled warm roof system 22 Kings Avenue Stone Staffordshire",
+    "type": "Householder Map Reference: E:390008 N:334294",
+    "flags": []
+  },
+  {
+    "ref": "26/43054/FUL",
+    "week": "18-december-2026",
+    "source_pdf": "https://www.staffordbc.gov.uk/planning-weekly-list-18-december-2026",
+    "proposal": "Replacement Windows to front elevation in the Conservation Area 39 Gaolgate Street Stafford Staffordshire",
+    "type": "Full Application Map Reference: E:392172 N:323364",
+    "flags": []
+  },
+  {
+    "ref": "26/43086/FUL",
+    "week": "18-december-2026",
+    "source_pdf": "https://www.staffordbc.gov.uk/planning-weekly-list-18-december-2026",
+    "proposal": "Erection of a single dwelling, with associated landscaping and other associated works Land At Ashbarn Farm Hand Leason Wood Grindley",
+    "type": "Full Application Map Reference: E:403455 N:329418",
+    "flags": []
+  },
+  {
+    "ref": "26/43203/FUL",
+    "week": "18-december-2026",
+    "source_pdf": "https://www.staffordbc.gov.uk/planning-weekly-list-18-december-2026",
+    "proposal": "Proposed change of use of agricultural buildings and land within their curtilage to 4no. dwellings and detached garaging Fernhill Farm Fernhill Road Sutton",
+    "type": "Full Application Map Reference: E:375835 N:322581",
+    "flags": []
+  },
+  {
+    "ref": "26/43110/HOU",
+    "week": "18-december-2026",
+    "source_pdf": "https://www.staffordbc.gov.uk/planning-weekly-list-18-december-2026",
+    "proposal": "Remove existing conservatory. Single storey rear extension. Front canopy porch. Front and rear balconies. Construction of an external gym. Internal re-modelling and enhance external appearance Arley House Bury Ring Billington",
+    "type": "Householder Map Reference: E:388737 N:320913",
+    "flags": []
+  },
+  {
+    "ref": "26/43124/ANX",
+    "week": "18-december-2026",
+    "source_pdf": "https://www.staffordbc.gov.uk/planning-weekly-list-18-december-2026",
+    "proposal": "Erection of detached double garage with annex above. 40 Brocton Road Milford Stafford",
+    "type": "Householder Map Reference: E:397254 N:320929 18/12/26",
+    "flags": []
+  },
+  {
+    "ref": "26/43138/HOU",
+    "week": "18-december-2026",
+    "source_pdf": "https://www.staffordbc.gov.uk/planning-weekly-list-18-december-2026",
+    "proposal": "Proposed single storey rear and two storey front extensions 40 Parkway Trentham Stoke-On-Trent",
+    "type": "Householder Map Reference: E:385995 N:341421",
+    "flags": []
+  },
+  {
+    "ref": "26/43209/PAGR",
+    "week": "18-december-2026",
+    "source_pdf": "https://www.staffordbc.gov.uk/planning-weekly-list-18-december-2026",
+    "proposal": "Prior Approval - Proposed agricultural building for storage of hay/straw and agricultural machinery Holly Bush Farm Garshall Green Stafford",
+    "type": "Agricultural Prior Approval Map Reference: E:396817 N:334031 18/12/26",
+    "flags": []
   }
 ]
